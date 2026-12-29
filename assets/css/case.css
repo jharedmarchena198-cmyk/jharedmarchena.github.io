@@ -143,7 +143,7 @@
 .bar .track{flex:1;display:flex;align-items:center;gap:12px;min-width:0}
 .bar i{flex:none}
 
-.times{display:flex;gap:48px;flex-wrap:wrap}
+.times{display:flex;gap:16px 48px;flex-wrap:wrap}
 .times div{display:flex;flex-direction:column;gap:4px}
 .times b{font-weight:400;font-size:clamp(36px,3.34vw,48px);color:var(--text);line-height:1.2}
 .times b.a{color:var(--accent)}
